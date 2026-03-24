@@ -3,110 +3,166 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ZedmateX Portfolio</title>
+<title>ZedmateX</title>
 
 <style>
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: 'Segoe UI', sans-serif;
     background: #0f172a;
     color: white;
 }
 
-header {
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: #020617;
+    position: sticky;
+    top: 0;
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
     text-align: center;
-    padding: 50px;
-    background: #1e293b;
+    padding: 80px 20px;
 }
 
-header h1 {
-    font-size: 40px;
-    margin: 0;
+.hero h1 {
+    font-size: 45px;
 }
 
+.hero p {
+    color: #94a3b8;
+}
+
+.btn {
+    margin: 10px;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-whatsapp {
+    background: #25D366;
+    color: black;
+}
+
+.btn-email {
+    background: #38bdf8;
+    color: black;
+}
+
+/* SECTIONS */
 section {
-    padding: 40px;
-    max-width: 900px;
+    padding: 50px 20px;
+    max-width: 1100px;
     margin: auto;
 }
 
 h2 {
-    border-bottom: 2px solid #38bdf8;
-    padding-bottom: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
 }
 
 .card {
     background: #1e293b;
     padding: 20px;
-    margin-top: 20px;
-    border-radius: 10px;
+    border-radius: 15px;
+    transition: 0.3s;
 }
 
-ul {
-    list-style: none;
-    padding: 0;
-}
-
-ul li {
+.card:hover {
+    transform: translateY(-10px);
     background: #334155;
-    margin: 5px;
-    padding: 10px;
-    border-radius: 5px;
 }
 
+/* FOOTER */
 footer {
     text-align: center;
     padding: 20px;
-    background: #1e293b;
+    background: #020617;
 }
 </style>
 </head>
 
 <body>
 
-<header>
+<!-- NAVBAR -->
+<nav>
+    <h2>ZedmateX</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
     <h1>ZedmateX 🚀</h1>
-    <p>Desktop Support | Remote IT Specialist</p>
-</header>
+    <p>Smart IT Solutions | Remote Support | Cloud Services</p>
 
-<section>
-    <h2>About Me</h2>
-    <div class="card">
-        <p>I provide remote desktop support, troubleshooting, and software setup services. I help clients solve technical issues quickly and efficiently.</p>
+    <a href="https://wa.me/918826727315" class="btn btn-whatsapp">WhatsApp Me</a>
+    <a href="mailto:zedmatex@gmail.com" class="btn btn-email">Email Me</a>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>💼 Services</h2>
+    <div class="grid">
+        <div class="card">Desktop & End User Support</div>
+        <div class="card">Remote Troubleshooting (AnyDesk)</div>
+        <div class="card">Microsoft Intune & Azure Setup</div>
+        <div class="card">Entra ID & Cloud Identity Management</div>
+        <div class="card">System Optimization & Performance Boost</div>
+        <div class="card">Small Business IT Setup</div>
     </div>
 </section>
 
-<section>
-    <h2>Skills</h2>
-    <div class="card">
-        <ul>
-            <li>Windows Troubleshooting</li>
-            <li>Remote Support (AnyDesk)</li>
-            <li>Software Installation</li>
-            <li>System Optimization</li>
-        </ul>
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>🚀 Projects</h2>
+    <div class="grid">
+        <div class="card">Modern Workplace Setup for Schools</div>
+        <div class="card">Small Business IT Infrastructure Setup</div>
+        <div class="card">Office Network & System Configuration</div>
+        <div class="card">Cloud Integration for Businesses</div>
+        <div class="card">Remote Support & Issue Resolution</div>
     </div>
 </section>
 
-<section>
-    <h2>Projects</h2>
-    <div class="card">
-        <p>✔ Fixed printer & plotter issues remotely</p>
-        <p>✔ Installed and configured software for clients</p>
-        <p>✔ Provided live troubleshooting support</p>
-    </div>
-</section>
-
-<section>
-    <h2>Contact</h2>
+<!-- CONTACT -->
+<section id="contact">
+    <h2>📞 Contact</h2>
     <div class="card">
         <p>Email: zedmatex@gmail.com</p>
-        <p>WhatsApp: +918826727315</p>
+        <p>WhatsApp: +91 8826727315</p>
     </div>
 </section>
 
+<!-- FOOTER -->
 <footer>
-    <p>© 2026 ZedmateX</p>
+    <p>© 2026 ZedmateX | All Rights Reserved</p>
 </footer>
 
 </body>
